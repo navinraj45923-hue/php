@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+// All backend PHP logic resides within these tags
+$greeting = "Hello, Web Developer!"; 
+echo "<h1>" . $greeting . "</h1>"; 
+?>
+
+</body>
+</html>
